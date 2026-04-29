@@ -1,0 +1,9 @@
+.venv/
+.env
+*.db
+*.db-journal
+__pycache__/
+*.pyc
+bin/
+server/*.conf
+server/*.key
